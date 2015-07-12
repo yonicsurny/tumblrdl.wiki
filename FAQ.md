@@ -1,5 +1,5 @@
 ##### Cron job
-> You can even add a [cron job](http://corenominal.org/howto-setup-a-crontab-file/) to perform the download process of all your favorite blog photos using the given `tumblrdl_process.sh`bash script.
+> You can even add a [cron job](http://corenominal.org/howto-setup-a-crontab-file/) to perform the download process of all your favorite blog photos using the given `tumblrdl_process.sh` bash script.
 
 > Using `crontab -e` enter the following (launch download every hour):
 
